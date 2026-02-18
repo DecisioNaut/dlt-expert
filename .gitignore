@@ -1,0 +1,57 @@
+# Git ignore for dlt-expert skill
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# dlt specific
+.dlt/secrets.toml
+.dlt/*.db
+.dlt/*.duckdb
+
+# Planning/working files (per skill-smith recommendations)
+PLANNING.md
+VALIDATION.md
+.validation-cache/
+*.tmp
+
+# Build artifacts
+*.log
